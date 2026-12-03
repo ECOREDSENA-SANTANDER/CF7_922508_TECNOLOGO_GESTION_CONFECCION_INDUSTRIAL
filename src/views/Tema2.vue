@@ -30,8 +30,8 @@
 
     p La operación, la tarea y la subtarea representan niveles diferentes de descomposición. Aunque en la práctica pueden emplearse como expresiones equivalentes, distinguirlas permite establecer con mayor precisión qué se transforma, qué resultado se espera y cuáles acciones integran el método.
 
-    .row.justify-content-center.align-items-center.mb-4
-      .col-lg-3.mb-3 
+    .row.justify-content-center.align-items-center.mb-4(data-aos="zoom-in-left")
+      .col-lg-3.mb-3.col-8.col-md-6
         img(src='@/assets/curso/temas/t2/img02.png', alt='')
       .col-lg-9
         TabsA.color-acento-botones
@@ -76,7 +76,7 @@
             td ¿Qué acción física permite ejecutar la subtarea?
             td Alcanzar la plantilla ubicada en la superficie lateral.
 
-    img(src='@/assets/curso/temas/t2/podcast.png', alt='')
+    img(src='@/assets/curso/temas/t2/podcast.png', alt='')(data-aos="zoom-in-left")
     .row.justify-content-center.g-0(data-aos="fade-right").mb-4
       .col-lg-12
         .tarjeta.clr--pink.p-4.rounded-0.h-100.color-primario
@@ -88,7 +88,7 @@
             .indicador--click(v-if="mostrarIndicadorTarjetaAudio")
             p.mb-0 Explore el pódcast y profundice en los “Criterios para descomponer el trabajo”, identificando cómo reconocer y organizar las tareas y subtareas de acuerdo con las acciones, los recursos y las condiciones técnicas que intervienen en cada proceso.
 
-    .row.justify-content-center.align-items-center.mb-3
+    .row.justify-content-center.align-items-center.mb-3(data-aos="zoom-in-left")
       .col-lg-9
         .titulo-sexto.color-acento-contenido(data-aos='fade-right')
           h5 Tabla 9.
@@ -169,7 +169,7 @@
 
     p Después de descomponer la operación, cada tarea puede examinarse según su propósito, entrada, salida, recursos, condiciones y relación con las actividades anteriores y posteriores.
 
-    .row.justify-content-center.align-items-center.mb-3
+    .row.justify-content-center.align-items-center.mb-3(data-aos="zoom-in-left")
       .col-lg-8
         .titulo-sexto.color-acento-contenido(data-aos='fade-right')
           h5 Tabla 10.
@@ -213,7 +213,7 @@
                 td #[b Dependencias]
                 td Debe indicar qué actividad anterior abastece la tarea y cuál recibe su resultado.
 
-    p La descomposición no debe utilizarse para responsabilizar de manera aislada a quien ejecuta la operación. Una dificultad puede originarse en la preparación del material, la ubicación de los recursos, la variación entre piezas, el funcionamiento del equipo o la información técnica. El análisis debe conservar la perspectiva del sistema de trabajo y reconocer las interdependencias existentes.
+    p(data-aos="zoom-in-left") La descomposición no debe utilizarse para responsabilizar de manera aislada a quien ejecuta la operación. Una dificultad puede originarse en la preparación del material, la ubicación de los recursos, la variación entre piezas, el funcionamiento del equipo o la información técnica. El análisis debe conservar la perspectiva del sistema de trabajo y reconocer las interdependencias existentes.
 
     separador
     #t_2_2.titulo-segundo.mb-4(data-aos="zoom-in-left")
@@ -225,7 +225,7 @@
         .col-lg-5.p-0
           img.w-100.h-100.d-block.object-fit-cover(src='@/assets/curso/temas/t2/img03.png', alt='')
         .col-lg-7
-          .row.mb-0.p-5
+          .row.mb-0.p-lg-5.p-4
             .col-lg-12
               p Estos principios no deben interpretarse como mecanismos destinados exclusivamente a acelerar el trabajo. Un movimiento más rápido no representa una mejora cuando aumenta la tensión, dificulta el control del material o incrementa la probabilidad de error. La alternativa debe favorecer una ejecución estable y conservar las condiciones de seguridad, calidad y precisión.
               p Estos principios no deben interpretarse como mecanismos destinados exclusivamente a acelerar el trabajo. Un movimiento más rápido no representa una mejora cuando aumenta la tensión, dificulta el control del material o incrementa la probabilidad de error. La alternativa debe favorecer una ejecución estable y conservar las condiciones de seguridad, calidad y precisión.
@@ -383,13 +383,13 @@
                   td La pieza debe regresar a la zona central después de depositarse.
                   td La verificación se realiza antes de transferir la unidad.
 
-    p La alternativa no puede aprobarse únicamente porque presenta menos movimientos. También deben revisarse la calidad obtenida, la facilidad de uso, la conservación del material, la seguridad, la compatibilidad con diferentes tallas y la continuidad con las operaciones relacionadas.
+    p(data-aos="zoom-in-left") La alternativa no puede aprobarse únicamente porque presenta menos movimientos. También deben revisarse la calidad obtenida, la facilidad de uso, la conservación del material, la seguridad, la compatibilidad con diferentes tallas y la continuidad con las operaciones relacionadas.
 
     separador
     #t_2_3.titulo-segundo.mb-4(data-aos="zoom-in-left")
       h2 2.3  Tecnología, maquinaria y equipos
 
-    .row.justify-content-center.align-items-center.mb-4
+    .row.justify-content-center.align-items-center.mb-4(data-aos="zoom-in-left")
       .col-lg-12
         img(src='@/assets/curso/temas/t2/img07.png', alt='')
     p La tecnología interviene en el método al modificar la forma de preparar, posicionar, transformar, verificar y transferir el producto. Una máquina, un sistema programable, una plantilla o una guía no constituyen mejoras por sí mismos; su aporte depende de la correspondencia con el producto, el material, la operación, la capacidad requerida y las condiciones de utilización.
@@ -448,7 +448,7 @@
         span Criterios de correspondencia técnica
     p La selección del recurso debe comenzar por los requisitos de la operación. Deben considerarse la configuración de la costura, la puntada, el tipo de material, el número de capas, la geometría de la pieza, el sistema de alimentación, el grado de precisión, la frecuencia de cambio y la cantidad prevista.
 
-    .row.justify-content-center.align-items-center.mb-4
+    .row.justify-content-center.align-items-center.mb-4(data-aos="zoom-in-left")
       .col-lg-10
         .titulo-sexto.color-acento-contenido(data-aos='fade-right')
           h5 Tabla 15.
@@ -504,7 +504,7 @@
                 td Instrucciones del fabricante y evaluación aplicable.
     p La ISO 12100:2010 establece principios para identificar peligros, valorar riesgos y aplicar medidas de reducción durante el ciclo de vida de la maquinaria. Por tanto, una propuesta de método no puede anular resguardos, modificar controles sin autorización ni introducir dispositivos que interfieran con el funcionamiento seguro del equipo (ISO, 2010).
 
-    .cajon.color-acento-contenido.p-4.mb-4
+    .cajon.color-acento-contenido.p-4.mb-4(data-aos="zoom-in-left")
       .h4 Restricción técnica
       p.mb-0 Ninguna reducción de movimientos justifica retirar protecciones, alterar sensores, bloquear dispositivos de parada o intervenir configuraciones reservadas para personal autorizado.
 
@@ -517,7 +517,7 @@
         img(src='@/assets/curso/temas/t2/img08.png', alt='')
     p La incorporación tecnológica redistribuye funciones. En una máquina convencional, la persona puede controlar la orientación, el accionamiento, la velocidad y la trayectoria. En un equipo de ciclo automático, la intervención puede concentrarse en cargar, posicionar, activar, verificar y retirar. Esta diferencia exige rediseñar el método completo y no únicamente sustituir un equipo por otro.
 
-    .row.justify-content-center.align-items-center.mb-3
+    .row.justify-content-center.align-items-center.mb-3(data-aos="zoom-in-left")
       .col-lg-10
         .titulo-sexto.color-acento-contenido(data-aos='fade-right')
           h5 Tabla 16.
@@ -558,7 +558,7 @@
 
     p La automatización puede reducir acciones repetitivas y favorecer la uniformidad, pero también introduce necesidades de programación, mantenimiento, preparación y control. Cuando el volumen es bajo o las referencias cambian con frecuencia, el tiempo requerido para alistar el sistema puede limitar su conveniencia. Por ello, la decisión debe considerar el ciclo completo de utilización y no únicamente la duración de la transformación automática.
 
-    img(src='@/assets/curso/temas/t2/podcast2.png', alt='')
+    img(src='@/assets/curso/temas/t2/podcast2.png', alt='')(data-aos="zoom-in-left")
     .row.justify-content-center.g-0(data-aos="fade-right").mb-4
       .col-lg-12
         .tarjeta.clr--pink.p-4.rounded-0.h-100.color-primario
@@ -574,7 +574,7 @@
       .h4 Principio de decisión
       p.mb-0 La tecnología debe adaptarse al método requerido y a las condiciones productivas. Incorporar un equipo de mayor complejidad sin revisar el abastecimiento, la preparación, la carga, la descarga y el cambio de referencia puede trasladar las demoras en lugar de eliminarlas.
 
-    p El análisis integrado de operaciones, tareas, movimientos y recursos tecnológicos permite formular métodos técnicamente sustentados. La alternativa resultante debe conservar la construcción aprobada, responder al comportamiento del material y coordinar la interacción entre la persona, el puesto y el equipo. Solo después de comprobar estas condiciones puede avanzarse hacia su documentación, evaluación e implementación.
+    p(data-aos="zoom-in-left") El análisis integrado de operaciones, tareas, movimientos y recursos tecnológicos permite formular métodos técnicamente sustentados. La alternativa resultante debe conservar la construcción aprobada, responder al comportamiento del material y coordinar la interacción entre la persona, el puesto y el equipo. Solo después de comprobar estas condiciones puede avanzarse hacia su documentación, evaluación e implementación.
 
 
 
