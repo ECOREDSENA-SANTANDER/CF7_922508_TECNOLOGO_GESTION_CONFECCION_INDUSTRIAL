@@ -334,7 +334,7 @@
     p El diagrama de recorrido muestra sobre un plano la trayectoria seguida por una persona, un material o un producto. Su construcción requiere representar la distribución física del área e identificar puestos, máquinas, mesas, contenedores, zonas de almacenamiento y puntos de control. Sobre esta base se trazan líneas que indican el sentido del desplazamiento y se numeran los puntos de acuerdo con la secuencia observada.
 
 
-    .bloque-texto-g.bloque-texto-g--inverso.color-secundario.p-3.p-sm-4.p-md-5.mb-4
+    .bloque-texto-g.bloque-texto-g--inverso.bg8.p-3.p-sm-4.p-md-5.mb-4
       .bloque-texto-g__img(data-aos="zoom-in-left")(
         :style="{'background-image': `url(${require_src('@/assets/curso/temas/t3/img11.png')})`}"
       )
